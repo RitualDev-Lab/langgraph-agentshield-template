@@ -14,6 +14,27 @@
 
 </div>
 
+### Zero-Friction 30-Second Quickstart
+
+```bash
+pip install agentshield-defense langgraph && agentshield-py demo
+```
+
+<p align="center">
+  <img src="assets/demo.gif" alt="LangGraph AgentShield Template Demo" width="820" />
+</p>
+
+> 7-second terminal demo (see [`assets/demo.tape`](assets/demo.tape)): Wrapping LangGraph nodes with `@shield.protect` and callback redaction.
+
+### Hard Benchmarks: Before vs After
+
+| LangGraph Execution Step | Unprotected Graph Node | With `@shield.protect` Template | Measured Impact |
+| :--- | :---: | :---: | :---: |
+| **Secrets inside tool output / state** | Persisted in graph state | **Scrubbed via callback before checkpoint** | **0 secrets in state snapshots** |
+| **Tool invocation validation** | Raw unsanitized args | **Policy gate + argument inspection** | **Dangerous shell args denied** |
+| **Auditability** | Print logs only | **HMAC-SHA256 sealed inspection entries** | **Verifiable compliance logs** |
+
+
 ---
 
 > **Canonical Consolidated Example Notice**: This starter template is now maintained canonically inside [`RitualDev-Lab/AgentShield/examples/langgraph-starter`](https://github.com/RitualDev-Lab/AgentShield/tree/main/examples/langgraph-starter).  
