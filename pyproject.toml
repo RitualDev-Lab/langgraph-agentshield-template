@@ -5,10 +5,43 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "langgraph-agentshield-template"
 version = "1.0.0"
-description = "Production Python LangGraph Multi-Agent Template with @shield.protect Zero-Leak Sandboxing"
+description = "LangGraph multi-agent Python template with @shield.protect zero-leak secret redaction & sandbox."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "Apache-2.0" }
+keywords = [
+    "langgraph",
+    "langchain",
+    "agentshield",
+    "ai-agents",
+    "ai-agent-security",
+    "zero-leak",
+    "secret-redaction",
+    "sandbox",
+    "llm-security",
+    "multi-agent",
+    "python",
+    "starter-template"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Typing :: Typed"
+]
+
+[project.urls]
+Homepage = "https://ritualdev.in/agentshield"
+Repository = "https://github.com/RitualDev-Lab/langgraph-agentshield-template"
+Issues = "https://github.com/RitualDev-Lab/langgraph-agentshield-template/issues"
+Documentation = "https://ritualdev.in/docs"
 dependencies = [
     "agentshield-defense>=0.2.2",
     "langgraph>=1.2.23",
