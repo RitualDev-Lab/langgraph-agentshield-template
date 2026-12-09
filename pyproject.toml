@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "langgraph-agentshield-template"
 version = "1.0.0"
-description = "LangGraph multi-agent Python template with @shield.protect zero-leak secret redaction & sandbox."
+description = "LangGraph multi-agent Python starter with @shield.protect secret redaction & sandbox."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "Apache-2.0" }
@@ -15,12 +15,10 @@ keywords = [
     "agentshield",
     "ai-agents",
     "ai-agent-security",
-    "zero-leak",
     "secret-redaction",
     "sandbox",
     "llm-security",
     "multi-agent",
-    "python",
     "starter-template"
 ]
 classifiers = [
@@ -37,16 +35,18 @@ classifiers = [
     "Typing :: Typed"
 ]
 
-[project.urls]
-Homepage = "https://ritualdev.in/agentshield"
-Repository = "https://github.com/RitualDev-Lab/langgraph-agentshield-template"
-Issues = "https://github.com/RitualDev-Lab/langgraph-agentshield-template/issues"
-Documentation = "https://ritualdev.in/docs"
 dependencies = [
     "agentshield-defense>=0.2.2",
     "langgraph>=1.2.23",
     "langchain-core>=1.8.3"
 ]
+
+[project.urls]
+Homepage = "https://ritualdev.in/agentshield"
+Repository = "https://github.com/RitualDev-Lab/langgraph-agentshield-template"
+Issues = "https://github.com/RitualDev-Lab/langgraph-agentshield-template/issues"
+Documentation = "https://github.com/RitualDev-Lab/langgraph-agentshield-template#readme"
+Changelog = "https://github.com/RitualDev-Lab/langgraph-agentshield-template/releases"
 
 [project.optional-dependencies]
 dev = [
